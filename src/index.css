@@ -1,0 +1,69 @@
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+/* cards.jsx */
+.hotel_cards{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+/* HotalCards.jsx */
+#hotal_card_parent,#food_card_parent,#movie_card_parent{
+    font-size: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column; 
+    margin-top: 5px;
+}
+#hotal_card_child,#food_card_child,#movie_card_child{
+    background-color: lightgray;
+    width: 350px;
+    padding: 10px;
+    border-radius: 0px 0px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+}
+#headiing{
+    font-size: 30px;
+    border-radius: 10px;
+    margin-bottom: 5px; 
+}
+#image{
+    border-radius: 10px 10px 0px 0px;
+    width: 350px;
+}
+#amenities{
+    margin-left: 15px;
+}
+#hotal_card_parent:hover{
+    scale: 1.06;
+}
+
+#food_Cards{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-evenly;
+}
+/*
+#food_card_parent{
+   font-size: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column; 
+    margin-top: 5px;
+}
+#food_card_child{
+     background-color: lightgray;
+    width: 350px;
+    padding: 10px;
+    border-radius: 0px 0px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px; 
+} */
